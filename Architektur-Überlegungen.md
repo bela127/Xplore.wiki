@@ -1,4 +1,4 @@
-# Anforderungen
+# Anforderungen Datenbank Teil
 ## Knoten und Kanten
 Anstelle von einer Ordnerstruktur wird eine Graphstruktur mit gerichteten Kanten verwendet
 
@@ -19,8 +19,16 @@ Nicht alle Knoten sind "Ordner Knoten"
 * Modul Knoten
 ** Jedes Modul kann eine eigene Klasse von Knoten anbieten und verarbeiten (speichern von knoten?)
 
-# Module
+## Module
 Module verarbeiten Knoten einer bestimmten Klasse und bieten so Knotenspezifische Funktionalität
 Wie bindet man Module an, die Standartfunktionalität ersetzen
 
+# Anforderungen GUI
 
+## Module
+Im frontend gibt es bestimmte bereiche in denen Module ihr eigenes Frontend einbinden können
+
+* Settings
+** jedes Module kann seine eigenen Einstellungen registrieren
+* Knoten View
+** Für Jeden vom Modul bearbeiteten Knoten kann das Modul einen View mitliefern
