@@ -45,6 +45,8 @@ Jeder Knoten hat funktionsverweise bezw eltern
 ** Name kannn aber geändert werden
 * Container (noch überlegen ob sinnvoll)
 ** Dateien sind nicht direkt unter folder knoten sondern in Container gespeichert
+** Merge ist nötig???
+** Verhalten beim anlegen einer neuen Datei -> wo wird datei gespeichert? im einen im anderen in beiden?
 
 ## Verweise
 an beliebigen stellen speicherbar? eigenes Objekt
