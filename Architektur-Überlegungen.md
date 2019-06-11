@@ -19,7 +19,7 @@ Phisikalischer speicherort der Dateien
 Es gibt Knoten mit unterschiedlicher funktionalität
 Nicht alle Knoten sind "Ordner Knoten"
 
-Jeder Knoten hat funktionsverweise
+Jeder Knoten hat funktionsverweise bezw eltern
 
 * Ordner Knoten
 ** Sind Knoten untehalb derer "Datei Knoten" und andere "Ordner Knoten" liegen können
@@ -33,12 +33,18 @@ Jeder Knoten hat funktionsverweise
 ** Damit ist der entsprechende Knoten kind des Name Knotens dessen namen er trägt
 * Modul Knoten
 ** Jedes Modul kann eine eigene Klasse von Knoten anbieten und verarbeiten (speichern von knoten?)
-* Datenbank Knoten / Share Knoten
-** Jede Datenbank bietet als Schnittstelle einen Knoten an unter dem alle Knoten liegen die auf der Datenbank gespeichert sind
-** Share knoten bieten nur Teil der Datenbank an
+* Datenbank Knoten
+** Jede Schnittstelle einer Datenbank wird als Knoten repräsentiert, unter dem alle Knoten liegen die auf der Datenbank gespeichert sind.
+** dieser Knoten wird lokal gespeichert enthält alle Daten für den zugriff auf die Datenbank und erhält einen Lokalen Uniq Name
+* Share Knoten
+** Share knoten speichern welche teile einer Datenbank mit anderen geteilt werden
 * Alias Knoten
 ** Es gibt spezielle Knoten die eine UID einer Externen Datenbank beinhalten, und unter denen alle von mir angelegten referenzen die zwischen mir und der datenbank bestehen
-* Container Knoten
+** Dateien und Ordner Knoten einer anderen Datenbank die lokal als verweis gespeichert werden
+** Standartmäsig hat er den Orginalnamen (ggf Name Knoten in eigener Datenbank hinzugefügt)
+** Name kannn aber geändert werden
+* Container (noch überlegen ob sinnvoll)
+** Dateien sind nicht direkt unter folder knoten sondern in Container gespeichert
 
 ## Verweise
 an beliebigen stellen speicherbar? eigenes Objekt
