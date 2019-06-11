@@ -44,7 +44,10 @@ Jeder Knoten hat funktionsverweise bezw eltern
 * Standartmäsig hat er den Orginalnamen (ggf Name Knoten in eigener Datenbank hinzugefügt)
 * Name kannn aber geändert werden
 
-![share and Alias](bilder/Knoten_Speicherort_page001.svg)
+![share and Alias](https://github.com/bela127/Xplore/wiki/Architektur-Überlegungen/bilder/Knoten_Speicherort_page001.svg)
+
+![Knoten Speicherort bei verschiedenen Servern](https://github.com/bela127/Xplore/wiki/Architektur-Überlegungen/bilder/Knoten_Speicherort_page001.svg)
+
 
 ### Container (noch überlegen ob sinnvoll)
 * Dateien sind nicht direkt unter folder knoten sondern in Container gespeichert
