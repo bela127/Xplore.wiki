@@ -1,3 +1,8 @@
+# Ziele
+
+* Dateien können an mehreren orten "gleichzeitig liegen" bzw es gib links zwischen Orten
+* Es ist egal wo Dateien liegen, nur ihre tags spezifizieren einen uneindeutigen Ort
+
 # Anforderungen Datenbank Teil
 ## Knoten und Kanten
 Anstelle von einer Ordnerstruktur wird eine Graphstruktur mit gerichteten Kanten verwendet
@@ -15,9 +20,13 @@ Nicht alle Knoten sind "Ordner Knoten"
 * Datei Knoten
 ** Sind Knoten die mit einer Datei verknüpft sind
 * Name Knoten
-** 
+** (Tags) Jeder vergebene Name wird nicht als String sonder als einmaliger UID Nameknoten gespeichert
 * Modul Knoten
 ** Jedes Modul kann eine eigene Klasse von Knoten anbieten und verarbeiten (speichern von knoten?)
+* Datenbank Knoten
+**
+* Alias Knoten
+* Container Knoten
 
 ## Module
 Module verarbeiten Knoten einer bestimmten Klasse und bieten so Knotenspezifische Funktionalität
