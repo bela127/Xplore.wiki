@@ -44,7 +44,7 @@ Jeder Knoten hat funktionsverweise bezw eltern
 * Standartmäsig hat er den Orginalnamen (ggf Name Knoten in eigener Datenbank hinzugefügt)
 * Name kannn aber geändert werden
 
-![Knoten Speicherort bei verschiedenen Servern](bilder/Knoten_Speicherort_page001.svg)
+![Knoten Speicherort bei verschiedenen Servern](bilder/index.png)
 
 
 ### Container (noch überlegen ob sinnvoll)
